@@ -1,7 +1,9 @@
-# XAUUSD AI Trading analysis 
+# 🤖 XAUUSD (Gold) AI Analysis Telegram Bot
 
-Bot Telegram otomatis untuk analisis pair XAUUSD (Gold) dengan AI
-yang terhubung langsung dengan chart real time dan web berita ekonomi.
+Bot Telegram otomatis yang dirancang untuk melakukan analisis teknikal dan fundamental secara real-time pada *pair* **XAUUSD (Emas)** menggunakan gabungan data harga real-time, teknik *web scraping* berita ekonomi, dan logika AI.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
 ## ✨ Fitur
 
