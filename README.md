@@ -23,12 +23,13 @@ Bot Telegram otomatis yang dirancang untuk melakukan analisis teknikal dan funda
 ## 📦 Instalasi
 
 ```bash
-git clone https://github.com/maulanaazhar.id/xau-ai.git
+git clone https://github.com/maulanaazharid/xau-ai.git
 cd xau-ai
 pip install -r requirements.txt
 cp .env.example .env
 # Isi .env dengan token & API key
 python bot.py
+```
 
 ## 📄 License
 
